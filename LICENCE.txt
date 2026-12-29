@@ -5,6 +5,7 @@ is, unless otherwise specified, released under the MIT licence as follows:
 
 Copyright 2008-2014 Alistair Kearney, Allen Chang, Scott Hughes, Symphony Team
 Copyright 2015-2016 Symphony CMS Community (https://github.com/symphonists/pagesfield/graphs/contributors)
+Copyright since 2026 Sym8
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
